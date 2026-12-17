@@ -1,0 +1,4 @@
+interface:
+  display_name: "Super Prompter"
+  short_description: "Turn a gut reaction into a precise creative prompt"
+  default_prompt: "Use $super-prompter to help me pinpoint what feels off about this edit and write a prompt to fix it."
