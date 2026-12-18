@@ -1,12 +1,25 @@
 # Super Prompter
 
+![One complaint, two edits. Show the strings earlier or trim the repeated sanding.](assets/hero.svg)
+
 **Turn "something feels off" into a prompt someone can act on.**
 
-Super Prompter v2 is a conversational AI skill for Codex. It turns rough ideas into prompts for editors, designers, developers, researchers and tutors. When two interpretations lead to different work, it asks one focused question.
+Super Prompter v3 is a conversational AI skill for Codex and Claude Code. It turns rough ideas into prompts for editors, designers, developers, researchers and tutors. When two interpretations lead to different work, it asks one focused question.
 
 [Quick start](#quick-start) · [Worked examples](examples/README.md) · [Read the skill](SKILL.md) · [Contribute](#contributing)
 
 ## See it work
+
+Try the same complaint with two different answers. In a short film about a guitar maker, the opening lingers on hands sanding wood.
+
+| What you mean by "the intro drags" | What the editor receives |
+| --- | --- |
+| "I can't tell what they're making." | Move the close-up of the strings earlier. Keep the slow shots and save the full guitar reveal. |
+| "I know it's a guitar. The sanding repeats." | Cut the repeated action. Let the sanding sound carry over the first glimpse of the guitar. |
+
+These are condensed examples from text trials. [Try the poster and video checks](evals/media.md) to test what your assistant can inspect.
+
+### A full conversation
 
 > **You**
 > The intro drags, but I love the slow shots.
@@ -48,9 +61,11 @@ These short illustrations show how the requested level of help changes the respo
 
 ## Quick start
 
+[Install for Claude Code or build a local plugin](docs/INSTALLATION.md) · [Privacy](PRIVACY.md) · [Changes in v3](CHANGELOG.md)
+
 ### Try it in a chat
 
-Attach [SKILL.md](SKILL.md) or paste its contents into a new conversation. For specialist guidance also attach the relevant guide from the table below. A full installation includes all six guides. Then try this.
+Attach [SKILL.md](SKILL.md) or paste its contents into a new conversation. For specialist guidance also attach the relevant guide from the table below. A full installation includes all nine guides. Then try this.
 
 > Follow the Super Prompter instructions. My pricing page feels crowded. I have to keep all three plans. Help me explain the problem to my designer.
 
@@ -106,17 +121,28 @@ The skill stops at a copy-ready prompt unless you also ask for execution. [SKILL
 | Study design, literature reviews, analysis and evidence | [Research](references/research.md) |
 | Hints, proof review and formal reasoning | [Mathematics](references/mathematics.md) |
 | Testing a belief or comparing decisions | [Arguments and decisions](references/argument.md) |
-| Visual taste, sound, motion and references | [Creative direction](references/creative.md) |
+| Ambiguity, corrections and rejected suggestions | [Clarification](references/clarification.md) |
+| Layout, product imagery and artwork fidelity | [Design](references/design.md) |
+| Editing, motion and sound | [Video editing](references/video-editing.md) |
+| Physical feel, writing and reference transfer | [Creative direction](references/creative.md) |
 | Product behavior, bugs and verification | [Engineering](references/engineering.md) |
 | A failed generation or a new recipient | [Revisions](references/revision.md) |
 
 The skill uses relevant context available in the conversation. It can adjust to a correction like "I know the math, but I'm new to film editing." Ask "What assumptions are you making?" to review them, or "Start fresh for this task" to set them aside. The skill has no database or background tracking. Cross-session memory depends on the host and an explicit request.
 
+## Try a visual example
+
+<img src="assets/poster.svg" width="240" alt="Night Shift cinema poster with a large title and a small screening invitation" />
+
+Ask "Something feels off. Keep the moon and every word." If the problem is identifying the event, the brief should emphasize the screening. If the booking invitation is getting lost, the brief should draw attention to Reserve a seat. [Run both branches](evals/media.md).
+
 ## Contributing
+
+[Contribution guide](CONTRIBUTING.md) · [Architecture](docs/ARCHITECTURE.md) · [Security](SECURITY.md)
 
 A useful contribution starts with a sentence that could mean two different things. Share the sentence, two plausible replies and the edit each reply should produce. Use fictional or anonymized examples.
 
-- [Run the 14 manual conversation checks](evals/scenarios.md)
+- [Run the 17 manual conversation checks](evals/scenarios.md)
 - [Read the contributor instructions](AGENTS.md)
 - [Read the design notes](docs/discovery.md)
 - [Report a confusing response](https://github.com/unabrijed/superprompter/issues/new)

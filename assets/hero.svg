@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Super Prompter. One complaint, two edits.">
+<rect width="1200" height="360" rx="22" fill="#191836"/>
+<g font-family="DejaVu Sans,sans-serif">
+<g fill="#fff3cf"><text x="54" y="62" font-size="19" letter-spacing="4" font-weight="bold">SUPER PROMPTER</text>
+<text x="50" y="175" font-size="59" font-weight="bold" letter-spacing="-2">The intro</text>
+<text x="50" y="242" font-size="59" font-weight="bold" letter-spacing="-2">drags.</text></g>
+<path fill="none" stroke="#ff795a" stroke-width="4" d="M395 185H461Q489 185 489 157V127Q489 99 517 99H553M461 185Q489 185 489 213V239Q489 267 517 267H553"/>
+<g fill="#ff795a"><circle cx="553" cy="99" r="7"/><circle cx="553" cy="267" r="7"/></g>
+<g font-size="24" fill="#fff3cf"><text x="590" y="85">What are they making?</text><text x="590" y="253">I get it. Why are we still here?</text></g>
+<g font-size="29" font-weight="bold" fill="#ff9479"><text x="590" y="129">Show the strings earlier.</text><text x="590" y="297">Trim the repeated sanding.</text></g>
+</g></svg>
