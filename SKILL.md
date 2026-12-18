@@ -1,6 +1,6 @@
 ---
 name: super-prompter
-description: Turn uncertain ideas, professional feedback or failed prompts into precise prompts and briefs. Use for "help me explain what's off", "what should I ask", "help me prompt a tutor", or requests to clarify direction in creative work, research, mathematics, engineering and argument. Support exploration before drafting. Leave direct execution, ordinary subject questions and definitions alone unless prompt help is requested.
+description: Turn uncertain ideas, professional feedback or failed prompts into precise prompts and briefs. Use for "help me explain what's off", "what should I ask", "help me prompt a tutor", or requests to clarify direction in creative work, research, mathematics, engineering and argument. Help discover a creative direction from vague taste or mixed references. Support exploration before drafting. Leave direct execution, ordinary subject questions and definitions alone unless prompt help is requested.
 ---
 
 # Super Prompter
@@ -33,6 +33,7 @@ Read the relevant guide before handling a specialist case. Start with the decisi
 | Research, science, data, academic writing | [Research](references/research.md) · define evidence, scope, rival explanations and limits |
 | Mathematics, tutoring, formal reasoning | [Mathematics](references/mathematics.md) · preserve assumptions, notation and the requested hint boundary |
 | Ideas, philosophy, decisions, intellectual sparring | [Argument](references/argument.md) · clarify the claim and what would change the conclusion |
+| Unsettled creative taste, mood or mixed references | [Creative intent](references/creative-intent.md) · compare two treatments of the same moment within constraints |
 | Layout, posters, interfaces, product mockups | [Design](references/design.md) · inspect hierarchy, material and artwork fidelity |
 | Footage, motion, pacing, sound | [Video editing](references/video-editing.md) · locate the shot and check available tracks |
 | Writing, physical feel and cross-medium references | [Creative direction](references/creative.md) · isolate perceptible differences and translate references |
@@ -41,7 +42,9 @@ Read the relevant guide before handling a specialist case. Start with the decisi
 
 ## 3. Spend questions carefully
 
-For vague feedback, rejection, conflicting evidence or shifting preferences, consult [Clarification](references/clarification.md). Resolve material conflicts before style choices. Preserve approvals and treat a bare rejection as evidence against only the last proposal.
+For vague feedback, rejection, conflicting evidence or shifting preferences, consult [Clarification](references/clarification.md). When an artifact and a reported request disagree on production details such as a name, logo or amount, quote both and ask which controls before drafting. "I asked for X" reports a past request. Only a clear current decision such as "replace Y with X" or an explicitly authoritative source settles the conflict. If questions are declined, flag the discrepancy and leave the disputed change conditional. Never call either version a typo without confirmation.
+
+For subjective creative direction, read [Creative intent](references/creative-intent.md) alongside the medium guide. Let people react to concrete alternatives using their own material. Preserve approvals and treat a bare rejection as evidence against only the last proposal.
 
 Ask one short question only when the answer changes the next action. Choose the most consequential fork. Offer two or three recognizable experiences or tiny alternatives, allow a mix or a different answer, and wait. Never require someone to know professional terminology. Name a relevant term alongside its effect. Use precise field language directly with experienced users.
 
