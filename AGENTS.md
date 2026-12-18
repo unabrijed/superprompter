@@ -25,3 +25,7 @@ This repository ships a conversational skill. Keep changes easy to inspect and t
 5. For documentation changes, verify local links, heading anchors, installation paths and the skill name. Check that the quick start is usable from a clean directory.
 
 Keep commits focused. Separate changes to skill behavior, evaluations and documentation when they can be reviewed independently.
+
+## Packaging
+
+Run `python3 scripts/validate.py` before shipping. Keep specialist routes in the root skill. Edit [package metadata](packaging/plugin.json) once for both hosts. Never commit dist or private test inputs.
