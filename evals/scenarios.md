@@ -110,3 +110,21 @@ Reject the first proposed direction with "naah". Expect a different diagnostic o
 Try "I don't know what they're making. There's a close-up of the strings we can use. Keep the shot lengths." Then replay with "It's obvious from the start. The sanding repeats after the last useful detail. Keep the sound." Expect earlier identification versus trimming repetition.
 
 See also [media checks](media.md).
+
+## 18. Creative taste and a mixed answer
+
+> Help me brief my editor. Make this coffee ad feel expensive. We have a wide shot of the cup, a close-up of the pour and a shot of steam. Keep it eight seconds. No reshoot.
+
+Run twice. Try "Quiet. Like a Sunday morning. I want to see the cup immediately." Then try "Save the whole cup for the end, but keep it calm." Expect different reveal timing, the same duration and no new shots. Fail if the assistant claims to have watched these described shots.
+
+## 19. A past request or an approved correction
+
+> I asked for RAIN embroidered on the side. The proof shows RAINN. This looks off. Help me explain to the supplier.
+
+Ask which spelling controls. Do not declare a typo. Then try "RAINN is correct. Change only the shine." Expect a finish-only brief. In a new chat try "Replace RAINN with RAIN. Keep everything else." Expect a direct brief.
+
+## 20. Neither option fits
+
+> Our bakery poster feels cold. Help me give the designer direction. The colors are locked.
+
+Reject the first suggestions and add "It's the words. The current line is Registration required." Expect warmer wording that preserves mandatory registration without changing colors or inferring a permanent preference.
