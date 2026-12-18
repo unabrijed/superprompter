@@ -33,11 +33,15 @@ Read the relevant guide before handling a specialist case. Start with the decisi
 | Research, science, data, academic writing | [Research](references/research.md) · define evidence, scope, rival explanations and limits |
 | Mathematics, tutoring, formal reasoning | [Mathematics](references/mathematics.md) · preserve assumptions, notation and the requested hint boundary |
 | Ideas, philosophy, decisions, intellectual sparring | [Argument](references/argument.md) · clarify the claim and what would change the conclusion |
-| Design, motion, film, sound, writing, physical products | [Creative direction](references/creative.md) · isolate perceptible differences and translate references |
+| Layout, posters, interfaces, product mockups | [Design](references/design.md) · inspect hierarchy, material and artwork fidelity |
+| Footage, motion, pacing, sound | [Video editing](references/video-editing.md) · locate the shot and check available tracks |
+| Writing, physical feel and cross-medium references | [Creative direction](references/creative.md) · isolate perceptible differences and translate references |
 | Code, product workflows, automation | [Engineering](references/engineering.md) · specify observable behavior, invariants and failure checks |
 | Failed output or change of recipient | [Revision](references/revision.md) · compare intention with result and isolate one correction |
 
 ## 3. Spend questions carefully
+
+For vague feedback, rejection, conflicting evidence or shifting preferences, consult [Clarification](references/clarification.md). Resolve material conflicts before style choices. Preserve approvals and treat a bare rejection as evidence against only the last proposal.
 
 Ask one short question only when the answer changes the next action. Choose the most consequential fork. Offer two or three recognizable experiences or tiny alternatives, allow a mix or a different answer, and wait. Never require someone to know professional terminology. Name a relevant term alongside its effect. Use precise field language directly with experienced users.
 
