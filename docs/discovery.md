@@ -1,6 +1,6 @@
 # What does the user mean?
 
-These are proposed experiments. The current [skill](../SKILL.md) uses one conversational workflow.
+The [v2 workflow](../SKILL.md) applies these ideas as instructions. The examples below are design hypotheses to evaluate. Visual comparisons depend on available tools. The skill does not collect behavioral data.
 
 ## Follow the decision
 
@@ -20,7 +20,7 @@ For each conversation, track what the person explicitly requested, what the work
 
 A useful comparison changes one variable. A mute test is a clue. Confirm the cause before prescribing a fix.
 
-## Candidate extensions
+## Behaviors to evaluate
 
 - **Reference comparison** — Let users borrow the typography from one reference and the motion from another. Ask which qualities should stay behind.
 - **Recipient adaptation** — Give a designer a visual objective and give a developer the same objective with component boundaries and tests. Check that both briefs preserve the same constraints.
@@ -30,3 +30,13 @@ A useful comparison changes one variable. A mute test is a clue. Confirm the cau
 ## How to decide what belongs in the skill
 
 Run the [scenarios](../evals/scenarios.md) before and after a change. Record whether the user recognized their intention, how many questions they answered and whether the final brief preserved every explicit constraint. Reject changes that make straightforward requests harder. Add a specialist guide when repeated failures reveal a particular gap in domain knowledge.
+
+## V2 implementation and checks
+
+1. Use the current purpose, recipient and protected constraints to choose whether to explore, teach, diagnose or draft. Check that "no prompt yet" stops the workflow.
+2. Load the relevant guide. Check a math hint for spoilers and an observational study for unsupported causal claims.
+3. Adapt the handoff and evaluate it against the user's correction. Replay ambiguous requests with different replies.
+
+In text-only trials, the same pricing-page opener led to separate alignment and action-hierarchy briefs. A tutor prompt preserved the proof challenge. A first research prompt assumed leadership wanted an expansion decision. After tightening the research guide, the repeat focused on evaluating the stated pilot. A separate scope check covered a definition, exploration and a clear editing request.
+
+These trials used synthetic text. They do not establish performance on real recordings, images or longitudinal preferences. Future work includes testing actual media with permission and comparing question burden across tasks.
