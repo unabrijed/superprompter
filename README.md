@@ -2,7 +2,7 @@
 
 **Turn "something feels off" into a prompt someone can act on.**
 
-Super Prompter is a conversational AI skill for Codex. It helps you put design feedback, video edits, writing revisions and software changes into words. Describe what bothers you in everyday language. When the answer would change the work, it asks one focused question.
+Super Prompter v2 is a conversational AI skill for Codex. It turns rough ideas into prompts for editors, designers, developers, researchers and tutors. When two interpretations lead to different work, it asks one focused question.
 
 [Quick start](#quick-start) · [Worked examples](examples/README.md) · [Read the skill](SKILL.md) · [Contribute](#contributing)
 
@@ -30,11 +30,27 @@ the first tool touches the wood?
 
 "Make it faster" could have cost the film its best shots. The viewer needed a clue about what they were watching. Moving one detail earlier gives them that clue.
 
+## Try a different kind of task
+
+**Mathematics** · "I know induction. Help me ask a tutor for a hint on the sum of the first n odd numbers without spoiling it."
+
+> Ask to see my attempt. Keep my notation and ask one guiding question about the first gap. Wait for me to try it. Give a stronger hint only if I ask. Leave the decisive step to me.
+
+**Research** · "Our teams opted into meeting-free Fridays. Help me ask whether it worked. We have tickets closed per engineer for six weeks before and after."
+
+> Compare weekly changes for participating and nonparticipating teams. Check baseline differences and voluntary selection before attributing effects to the pilot. Report uncertainty and competing explanations. Keep conclusions specific to ticket throughput. If the comparison is weak, explain what remains unknown.
+
+**Exploration** · "I think meetings waste time. Challenge that idea first. No prompt yet."
+
+> Would you judge the meeting by what you personally got out of it or by the rework it prevented for the team?
+
+These short illustrations show how the requested level of help changes the response. You can change direction mid-conversation.
+
 ## Quick start
 
 ### Try it in a chat
 
-Attach [SKILL.md](SKILL.md) or paste its contents into a new conversation. Then try this.
+Attach [SKILL.md](SKILL.md) or paste its contents into a new conversation. For specialist guidance also attach the relevant guide from the table below. A full installation includes all six guides. Then try this.
 
 > Follow the Super Prompter instructions. My pricing page feels crowded. I have to keep all three plans. Help me explain the problem to my designer.
 
@@ -83,11 +99,24 @@ Start with what you notice. A screenshot, a short clip, a paragraph or a descrip
 
 The skill stops at a copy-ready prompt unless you also ask for execution. [SKILL.md](SKILL.md) contains the full workflow.
 
+## Specialist guides
+
+| When you need help with | Open |
+| --- | --- |
+| Study design, literature reviews, analysis and evidence | [Research](references/research.md) |
+| Hints, proof review and formal reasoning | [Mathematics](references/mathematics.md) |
+| Testing a belief or comparing decisions | [Arguments and decisions](references/argument.md) |
+| Visual taste, sound, motion and references | [Creative direction](references/creative.md) |
+| Product behavior, bugs and verification | [Engineering](references/engineering.md) |
+| A failed generation or a new recipient | [Revisions](references/revision.md) |
+
+The skill uses relevant context available in the conversation. It can adjust to a correction like "I know the math, but I'm new to film editing." Ask "What assumptions are you making?" to review them, or "Start fresh for this task" to set them aside. The skill has no database or background tracking. Cross-session memory depends on the host and an explicit request.
+
 ## Contributing
 
 A useful contribution starts with a sentence that could mean two different things. Share the sentence, two plausible replies and the edit each reply should produce. Use fictional or anonymized examples.
 
-- [Run the six manual conversation checks](evals/scenarios.md)
+- [Run the 14 manual conversation checks](evals/scenarios.md)
 - [Read the contributor instructions](AGENTS.md)
-- [Explore proposed extensions](docs/discovery.md)
+- [Read the design notes](docs/discovery.md)
 - [Report a confusing response](https://github.com/unabrijed/superprompter/issues/new)
