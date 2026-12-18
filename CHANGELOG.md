@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.1.0
+
+- Compare two concrete creative directions using available material. Carry selected qualities into one brief.
+- Confirm conflicts between past requests and proofs while honoring direct corrections.
+- Add three scenarios and a two-branch coffee ad example.
+
 ## 3.0.0
 
 - Separate guides for design, video editing and clarifying ambiguous feedback.

@@ -67,3 +67,19 @@ If the picture still jumps on mute, ask what changes across the cut before recom
 Both versions keep Friday firm. The choice isolates how directly to ask.
 
 [Back to the quick start](../README.md#quick-start)
+
+## Make it feel expensive
+
+Two fresh text trials used this opening request. The footage was described. These are shortened examples.
+
+> Help me brief my editor. Make this coffee ad feel expensive. We have a wide shot of the cup, a close-up of the pour and a shot of steam. Keep it eight seconds. No reshoot.
+
+**Question** · Would you rather see the cup immediately and linger on the steam, or start with the pour and save the whole cup for the end?
+
+**Answer A** · Quiet, like a Sunday morning. Show the cup immediately.
+
+> Start wide on the cup for two seconds. Cut close to the pour for three, then hold on the steam for three. Use only the existing footage. Check that the cup registers immediately and the steam has time to drift.
+
+**Answer B** · Keep it calm, but save the whole cup for the end.
+
+> Use the existing shots. Open on the pour for three seconds, linger on the steam for two, then reveal the whole cup for the final three. Keep the cuts simple. Watch muted to check that the last shot has room to settle.

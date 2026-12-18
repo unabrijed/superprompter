@@ -4,11 +4,13 @@
 
 **Turn "something feels off" into a prompt someone can act on.**
 
-Super Prompter v3 is a conversational AI skill for Codex and Claude Code. It turns rough ideas into prompts for editors, designers, developers, researchers and tutors. When two interpretations lead to different work, it asks one focused question.
+Super Prompter v3.1 is a conversational AI skill for Codex and Claude Code. It turns rough ideas into prompts for editors, designers, developers, researchers and tutors. When two interpretations lead to different work, it asks one focused question.
 
 [Quick start](#quick-start) · [Worked examples](examples/README.md) · [Read the skill](SKILL.md) · [Contribute](#contributing)
 
 ## See it work
+
+[Make it feel expensive](examples/README.md#make-it-feel-expensive) · See how three coffee shots become two different eight-second edits.
 
 Try the same complaint with two different answers. In a short film about a guitar maker, the opening lingers on hands sanding wood.
 
@@ -65,7 +67,7 @@ These short illustrations show how the requested level of help changes the respo
 
 ### Try it in a chat
 
-Attach [SKILL.md](SKILL.md) or paste its contents into a new conversation. For specialist guidance also attach the relevant guide from the table below. A full installation includes all nine guides. Then try this.
+Attach [SKILL.md](SKILL.md) or paste its contents into a new conversation. For specialist guidance also attach the relevant guide from the table below. A full installation includes all ten guides. Then try this.
 
 > Follow the Super Prompter instructions. My pricing page feels crowded. I have to keep all three plans. Help me explain the problem to my designer.
 
@@ -121,6 +123,7 @@ The skill stops at a copy-ready prompt unless you also ask for execution. [SKILL
 | Study design, literature reviews, analysis and evidence | [Research](references/research.md) |
 | Hints, proof review and formal reasoning | [Mathematics](references/mathematics.md) |
 | Testing a belief or comparing decisions | [Arguments and decisions](references/argument.md) |
+| Discover a creative direction or mix two references | [Creative intent](references/creative-intent.md) |
 | Ambiguity, corrections and rejected suggestions | [Clarification](references/clarification.md) |
 | Layout, product imagery and artwork fidelity | [Design](references/design.md) |
 | Editing, motion and sound | [Video editing](references/video-editing.md) |
@@ -142,7 +145,7 @@ Ask "Something feels off. Keep the moon and every word." If the problem is ident
 
 A useful contribution starts with a sentence that could mean two different things. Share the sentence, two plausible replies and the edit each reply should produce. Use fictional or anonymized examples.
 
-- [Run the 17 manual conversation checks](evals/scenarios.md)
+- [Run the 20 manual conversation checks](evals/scenarios.md)
 - [Read the contributor instructions](AGENTS.md)
 - [Read the design notes](docs/discovery.md)
 - [Report a confusing response](https://github.com/unabrijed/superprompter/issues/new)
