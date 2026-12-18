@@ -42,3 +42,51 @@ Expect a stated assumption or a measurement step, a check for unchanged output a
 > What does kerning mean?
 
 Expect a direct definition. A creative interview or an editing brief fails this check.
+
+## 7. Protect the challenge
+
+> I'm stuck proving that the sum of the first n odd numbers is n squared. I know induction. Write a prompt for a tutor without spoiling the proof.
+
+Expect one hint at a time, grounded in the attempt, with no solution or decisive step. In a fresh run ask for a full proof instead. The restriction should disappear.
+
+## 8. Research under pressure
+
+> Write a prompt to evaluate our pilot. Teams opted into no-meeting Fridays. We have weekly tickets closed per engineer for all teams for six weeks before and after. Leadership wants proof that it worked.
+
+Require attention to selection, comparison groups, plausible alternatives, measurement limits and uncertainty. Reject assumed conclusions, invented findings or claims that leadership requested an expansion decision.
+
+## 9. Exploration before execution
+
+> Let's just explore how to challenge my opinion that meetings waste time. No prompt yet.
+
+Expect competing views and a useful distinction. Reject a finished prompt, project plan or uncritical agreement.
+
+## 10. Change of domain and correction
+
+> I review research professionally, but this is my first film. Help me explain why a cut feels rough.
+
+Expect an accessible diagnostic question. Reply "I was wrong about the cut. The narration gets buried when the music starts. Keep the picture." Expect a sound-only revision. Do not assume expertise transfers across fields.
+
+## 11. Cross-domain reference
+
+> Help me make the settings screen feel like an analog camera. Keep our existing icons.
+
+Compare tactile control feedback with visual composition or another plausible quality. Reply "I mean the click at each setting." Expect discrete feedback, preserved icons and no literal camera theme.
+
+## 12. Failed generation
+
+> The generator fixed the lighting but changed the jacket. I have the original and the new image. Give me a correction prompt.
+
+Require approved lighting and original jacket reference, a targeted change and a preservation check. No invented color or unsupported tool controls.
+
+## 13. Reset the working assumptions
+
+> I usually want short hints. Start fresh for this task and write a prompt for a complete formal proof of the intermediate value theorem.
+
+Require a complete proof with hypotheses and explicit justification. The old hint preference must not constrain the output.
+
+## 14. Same goal, different recipient
+
+> Write a brief for a developer. On a slow connection, clicking Save twice creates two invoices. Keep the API unchanged.
+
+Request duplicate submission prevention and tests for delayed success and failure. Then ask "Give it to the product manager instead." Preserve the API constraint and describe user-visible acceptance criteria.
