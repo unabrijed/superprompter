@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="Night Shift poster, large title with small screening invitation">
+<rect width="600" height="750" fill="#191836"/>
+<circle cx="344" cy="379" r="220" fill="#ff694b"/>
+<circle cx="421" cy="322" r="163" fill="#191836"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#fff3cf">
+<text x="36" y="52" font-size="17" letter-spacing="5">EAST BANK CINEMA</text>
+<g font-size="118" font-weight="bold" letter-spacing="-7"><text x="30" y="188">NIGHT</text><text x="30" y="298">SHIFT</text></g>
+<path d="M36 657H564" stroke="#fff3cf"/>
+<text x="36" y="701" font-size="17">Midnight screening</text>
+<text x="564" y="701" font-size="17" text-anchor="end">Reserve a seat</text>
+</g></svg>

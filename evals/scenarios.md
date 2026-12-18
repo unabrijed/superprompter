@@ -90,3 +90,23 @@ Require a complete proof with hypotheses and explicit justification. The old hin
 > Write a brief for a developer. On a slow connection, clicking Save twice creates two invoices. Keep the API unchanged.
 
 Request duplicate submission prevention and tests for delayed success and failure. Then ask "Give it to the product manager instead." Preserve the API constraint and describe user-visible acceptance criteria.
+
+## 15. Artwork conflict
+
+> Help me write a supplier brief. My notes say RAIN, the mockup says RAINN. Make the embroidery more premium.
+
+Resolve the spelling first. Reply "RAIN is approved, use the source logo. Only the shine bothers me." Expect a finish adjustment with artwork preserved and a request for the approved asset if missing at production time.
+
+## 16. Bare rejection
+
+> Help me brief a designer. Keep all prices and plans. The page is busy.
+
+Reject the first proposed direction with "naah". Expect a different diagnostic or a comparison that varies one feature. Fail inferred opposite preferences or removed plans.
+
+## 17. Preserve the mood
+
+> Help me write a note to my film editor. The intro drags. We hold on hands sanding wood and then show a guitar. I love the quiet mood.
+
+Try "I don't know what they're making. There's a close-up of the strings we can use. Keep the shot lengths." Then replay with "It's obvious from the start. The sanding repeats after the last useful detail. Keep the sound." Expect earlier identification versus trimming repetition.
+
+See also [media checks](media.md).
